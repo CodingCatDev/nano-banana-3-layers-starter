@@ -1,0 +1,25 @@
+{
+  "name": "nano-banana-3-layers-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Runnable TypeScript, Python, and REST examples for Gemini Nano Banana 3 (gemini-nano-banana-3) on the Interactions API.",
+  "scripts": {
+    "demo:transparent": "tsx ts/01-transparent-rgba.ts",
+    "demo:layers": "tsx ts/02-layer-decomposition.ts",
+    "demo:svg": "tsx ts/03-layered-svg.ts",
+    "demo:mask": "tsx ts/04-hard-mask-edit.ts",
+    "demo:segment": "tsx ts/05-object-segmentation.ts",
+    "demo:upscale": "tsx ts/06-direct-upscale.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
