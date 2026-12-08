@@ -11,6 +11,7 @@
     "demo:mask": "tsx ts/04-hard-mask-edit.ts",
     "demo:segment": "tsx ts/05-object-segmentation.ts",
     "demo:upscale": "tsx ts/06-direct-upscale.ts",
+    "demo:color-font": "tsx ts/07-color-font-control.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

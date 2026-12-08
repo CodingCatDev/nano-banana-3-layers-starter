@@ -13,6 +13,7 @@ Companion starter repository for the CodingCat.dev blog post:
 | **Hard Mask-Based Editing** | `annotations: [{ type: "image_metadata", reference_type: "base_image" \| "mask" }]` | [`ts/04-hard-mask-edit.ts`](./ts/04-hard-mask-edit.ts) | [`python/04_hard_mask_edit.py`](./python/04_hard_mask_edit.py) |
 | **Multi-Object & Visual-Markup Segmentation** | Clean Image 1 + Red-Box Image 2 + `background: "transparent"` | [`ts/05-object-segmentation.ts`](./ts/05-object-segmentation.ts) | [`rest/segment-markup.sh`](./rest/segment-markup.sh) |
 | **Direct 4K & 8K Upsampling** | `generation_config.image_config.task: "upscale"` (image-only input, omit `aspect_ratio`) | [`ts/06-direct-upscale.ts`](./ts/06-direct-upscale.ts) | Use `task="upscale"` on `v1beta` |
+| **Exact HEX Color & Named Font Control** | Multi-turn `previous_interaction_id` with exact `#HEX` & font prompts | [`ts/07-color-font-control.ts`](./ts/07-color-font-control.ts) | Prompt `#7C3AED` + named typeface |
 
 ## Quickstart (TypeScript & `@google/genai@3.8.0`)
 
@@ -27,6 +28,7 @@ pnpm demo:svg
 pnpm demo:mask
 pnpm demo:segment
 pnpm demo:upscale
+pnpm demo:color-font
 ```
 
 ## Quickstart (Python)
@@ -57,3 +59,10 @@ python python/03_layered_svg.py
 - [Gemini Nano Banana 3 Model Card](https://aistudio.google.com/docs/models/gemini-nano-banana-3)
 - [Gemini API Image Generation Guide](https://aistudio.google.com/docs/image-generation)
 - [Nano Banana 3 Announcement](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+- [Gemini App Image Experience Announcement](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/)
+- [Google Antigravity: Nano Banana 3](https://antigravity.google/blog/nano-banana-3/)
+- [Developer's Guide to Nano Banana 3 (Google Cloud)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3)
+- [Ultimate Prompting Guide for Nano Banana](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana)
+- [Gemini for Business & Enterprise Scale Blog](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3)
+- [Google Pics x Nano Banana 3](https://blog.google/products/workspace/nano-banana-google-pics)
+- [SynthID Detector](https://synthid.com/)
